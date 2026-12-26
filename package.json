@@ -13,16 +13,16 @@
     "@astrojs/sitemap": "^3.7.8",
     "@iconify-json/academicons": "^1.2.4",
     "@iconify-json/ri": "^1.2.10",
-    "astro": "^7.5.1",
+    "astro": "^7.5.3",
     "astro-icon": "^1.2.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@unocss/astro": "^66.14.0",
-    "@unocss/postcss": "^66.14.0",
-    "@unocss/preset-uno": "^66.14.0",
-    "@unocss/reset": "^66.14.0",
-    "typescript": "^7.0.2",
-    "unocss": "^66.14.0"
+    "@unocss/astro": "^66.15.0",
+    "@unocss/postcss": "^66.15.0",
+    "@unocss/preset-uno": "^66.15.0",
+    "@unocss/reset": "^66.15.0",
+    "typescript": "^7.1.2",
+    "unocss": "^66.15.0"
   }
 }
